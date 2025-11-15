@@ -1,0 +1,8 @@
+C:\Users\nagamanika\OneDrive - Infinite Computer Solutions (India) Limited\Documents\pracice\class_eg_4\bin\Debug\class_eg_4.exe.config
+C:\Users\nagamanika\OneDrive - Infinite Computer Solutions (India) Limited\Documents\pracice\class_eg_4\bin\Debug\class_eg_4.exe
+C:\Users\nagamanika\OneDrive - Infinite Computer Solutions (India) Limited\Documents\pracice\class_eg_4\bin\Debug\class_eg_4.pdb
+C:\Users\nagamanika\OneDrive - Infinite Computer Solutions (India) Limited\Documents\pracice\class_eg_4\obj\Debug\class_eg_4.csproj.AssemblyReference.cache
+C:\Users\nagamanika\OneDrive - Infinite Computer Solutions (India) Limited\Documents\pracice\class_eg_4\obj\Debug\class_eg_4.csproj.CoreCompileInputs.cache
+C:\Users\nagamanika\OneDrive - Infinite Computer Solutions (India) Limited\Documents\pracice\class_eg_4\obj\Debug\class_eg_4.exe
+C:\Users\nagamanika\OneDrive - Infinite Computer Solutions (India) Limited\Documents\pracice\class_eg_4\obj\Debug\class_eg_4.pdb
+C:\Users\nagamanika\OneDrive - Infinite Computer Solutions (India) Limited\Documents\pracice\class_eg_4\obj\Debug\class_eg_4.exe.config
